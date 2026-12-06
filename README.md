@@ -1,6 +1,6 @@
 # Smart Home Environment Monitoring System
 
-**Internship:** Sumerix Global — Embedded Systems & IoT, Task 1  
+**Internship:** Maincrafts Internship — Embedded Systems & IoT, Task 1  
 **Controller:** Arduino Uno  
 **Implementation:** Arduino sketch with Wokwi online simulation
 
